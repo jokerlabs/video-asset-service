@@ -1,0 +1,29 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: video-asset-service
+
+# ─── Elasticsearch ──────────────────────────────────────────────────────────
+elasticsearch:
+  host: localhost
+  port: 9200
+  scheme: http
+  # username: elastic        # 若启用了认证，取消注释
+  # password: changeme
+  index:
+    name: video_assets
+
+# ─── SpringDoc / Swagger ────────────────────────────────────────────────────
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+# ─── 日志 ────────────────────────────────────────────────────────────────────
+logging:
+  level:
+    com.example.asset: DEBUG
+    co.elastic.clients: INFO
